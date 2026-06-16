@@ -1,0 +1,12 @@
+Run the graphic interface
+
+command
+
+python main.py
+
+----------------------------------------------------------------------------------
+For create file.exe 
+
+command
+
+python -m PyInstaller --onefile --windowed --add-data "DejaVuSans.ttf;." main.py

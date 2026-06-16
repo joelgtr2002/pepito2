@@ -1,0 +1,1 @@
+This is an English base text created for capacity measurement experiments. It contains simple sentences, neutral vocabulary, and a consistent structure to ensure stable behavior across homoglyph, spaces, zero‑width, and hybrid steganographic methods. The text is intentionally generic and does not carry semantic meaning beyond serving as a carrier for experimental evaluation. 
